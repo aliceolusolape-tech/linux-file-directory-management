@@ -90,3 +90,5 @@ Kali Linux
 ## Project Evidence
 
 Screenshots demonstrating the directory structure, file creation and file-copying process are provided in the evidence folder.
+
+![Directory Structure and File Copy Evidence](evidence/directory-structure-and-file-copy.png)
